@@ -1,0 +1,44 @@
+{
+  "name": "My PS5 Payloads",
+  "payloads": [
+    {
+      "id": "nexhen",
+      "name": "nexHEN",
+      "filename": "nexHEN-PS5.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
+      "description": "Homebrew enabler for PS4 and PS5. This is the PS5 build.",
+      "version": "v1.50",
+      "last_update": "2026-12-25",
+      "category": "Homebrew Enablers",
+      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
+      "author": "ItsJokerZz",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases"
+    },
+    {
+      "id": "shadowmountplus-14.23",
+      "name": "ShadowMountPlus (14.xx)",
+      "filename": "shadowmountplus.elf",
+      "url": "https://github.com/Fenix46/ShadowMountPlus-14.23/releases/download/1.7beta11-14.23.2/shadowmountplus.elf",
+      "description": "Background auto-mounter. Fork with support for firmware 14.00 to 14.42.",
+      "version": "1.7beta11-14.23.2",
+      "last_update": "2026-12-25",
+      "category": "Mounting",
+      "checksum": "daa33717855bfb01d3ba25142472e7840c1c6e56946015364bb8b107e210c63e",
+      "author": "Fenix46",
+      "source": "https://github.com/Fenix46/ShadowMountPlus-14.23/releases"
+    },
+    {
+      "id": "kstuff-ng-14.xx",
+      "name": "ElKerninoStuff (kstuff-ng 14.xx)",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.4/kstuff.elf",
+      "description": "Kernel and shell patches for firmware 14.xx. Continuation of kstuff-ng.",
+      "version": "v0.1.4",
+      "last_update": "2026-12-25",
+      "category": "Kernel",
+      "checksum": "f8bcdcb34d06631cdc307df6a4b5aab83c09bb1fc6eb839470f4ddfbea02f4d9",
+      "author": "Fenix46",
+      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases"
+    }
+  ]
+}
