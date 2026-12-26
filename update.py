@@ -7,6 +7,11 @@ import urllib.request
 
 FILE = "payloads.json"
 
+# The script does not update these payloads (use the "id" from payloads.json).
+# ftpsrv-ng: 1.16.2-ng is a pre-release, but it is the first one for 14.42.
+# Remove it from this list when a newer full release is available.
+PINNED = {"ftpsrv-ng"}
+
 
 def get_latest_release(repo):
     """Ask GitHub for the latest release of a repo ("owner/name")."""
@@ -58,6 +63,9 @@ def main():
     any_failed = False
     for payload in catalog["payloads"]:
         old_version = payload.get("version")
+        if payload.get("id") in PINNED:
+            print(f"PINNED   {payload['name']}: {old_version}")
+            continue
         try:
             changed = update_payload(payload)
         except Exception as error:

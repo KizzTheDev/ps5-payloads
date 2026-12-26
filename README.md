@@ -14,3 +14,7 @@ The payloads are the work of their authors. This repo only links to their releas
 2. Change `id`, `name`, `filename`, `description`, `category`, `author` and `source`.
 3. Make sure that `filename` is the exact name of the file in the GitHub release.
 4. Run `python update.py`. It fills in `url`, `version`, `last_update` and `checksum`.
+
+## Lock a version
+
+Add the `id` of the payload to `PINNED` in `update.py`.

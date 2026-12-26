@@ -26,6 +26,19 @@
       "checksum": "f8bcdcb34d06631cdc307df6a4b5aab83c09bb1fc6eb839470f4ddfbea02f4d9",
       "author": "Fenix46",
       "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases"
+    },
+    {
+      "id": "ftpsrv-ng",
+      "name": "ftpsrv-ng (14.42)",
+      "filename": "ftpsrv-ps5.elf",
+      "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16.2-ng/ftpsrv-ps5.elf",
+      "description": "FTP server on port 2121. Supports PS5 firmware 14.00 to 14.42.",
+      "version": "1.16.2-ng",
+      "last_update": "2026-12-24",
+      "category": "Networking & Servers",
+      "checksum": "284783dbf014235c44904ed83a2900398576191ce49dc2ccdc258d802a35a673",
+      "author": "drakmor",
+      "source": "https://github.com/drakmor/ftpsrv/releases"
     }
   ]
 }
