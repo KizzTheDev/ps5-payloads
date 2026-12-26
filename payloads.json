@@ -52,6 +52,19 @@
       "checksum": "6769b9d98fea6404e05abab11ba4c0409256c0bb49d50ebb9fdc66578edeead7",
       "author": "eymenhuda",
       "source": "https://github.com/eymenhuda/elnino-autoloader/releases"
+    },
+    {
+      "id": "recompstore",
+      "name": "RecompStore (installer)",
+      "filename": "RecompStore-Installer.elf",
+      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.1/RecompStore-Installer.elf",
+      "description": "Installs RecompStore, a homebrew app store. Firmware 14.00 to 14.42. Run once.",
+      "version": "v4.0.1",
+      "last_update": "2026-12-26",
+      "category": "Stores",
+      "checksum": "d08a3375eff2996525dc0ab89a21bee605d479c640d9a3780998a91d995c9a09",
+      "author": "elripalda",
+      "source": "https://github.com/elripalda/RecompStore/releases"
     }
   ]
 }
